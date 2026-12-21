@@ -2645,4 +2645,70 @@
     <string name="search_v2_recently_created">Recently created</string>
     <string name="search_v2_filter_by">Filter by %1$s</string>
 
+    <!-- API bridge: connected apps -->
+    <string name="api_bridge_consent_title">Allow %1$s to access Anytype?</string>
+    <string name="api_bridge_consent_body_all_read_write">%1$s will be able to read and edit all objects in all your channels while it is connected.</string>
+    <string name="api_bridge_consent_body_all_read_only">%1$s will only be able to read all objects in all your channels while it is connected.</string>
+    <plurals name="api_bridge_consent_body_channels_read_write">
+        <item quantity="one">%1$s will be able to read and edit all objects in %2$d channel while it is connected.</item>
+        <item quantity="other">%1$s will be able to read and edit all objects in %2$d channels while it is connected.</item>
+    </plurals>
+    <plurals name="api_bridge_consent_body_channels_read_only">
+        <item quantity="one">%1$s will only be able to read all objects in %2$d channel while it is connected.</item>
+        <item quantity="other">%1$s will only be able to read all objects in %2$d channels while it is connected.</item>
+    </plurals>
+    <string name="api_bridge_consent_body_choose_channels">Choose the channels that %1$s can access.</string>
+    <string name="api_bridge_consent_account">Account: %1$s</string>
+    <string name="api_bridge_consent_access">Access</string>
+    <string name="api_bridge_access_read_write">Read and edit</string>
+    <string name="api_bridge_access_read_only">Only read</string>
+    <string name="api_bridge_consent_channels">Channels</string>
+    <string name="api_bridge_all_channels">All channels</string>
+    <string name="api_bridge_consent_allow">Allow</string>
+    <string name="api_bridge_consent_deny">Don\'t allow</string>
+    <string name="api_bridge_manage_connected_apps">Manage connected apps</string>
+    <string name="api_bridge_sign_in_first">Sign in to Anytype first</string>
+    <string name="api_bridge_unverified_caller">Anytype couldn\'t verify the app that asked for access</string>
+    <string name="api_bridge_something_went_wrong">Something went wrong. Try again.</string>
+    <string name="api_bridge_connected_apps">Connected apps</string>
+    <string name="api_bridge_unavailable">Connected apps are unavailable</string>
+    <string name="api_bridge_not_ready">Anytype isn\'t ready. Try again in a moment.</string>
+    <string name="api_bridge_empty_title">No connected apps</string>
+    <string name="api_bridge_empty_description">When you allow an app to access Anytype, it appears here and you can disconnect it at any time.</string>
+    <string name="api_bridge_apps_with_access">Apps with access</string>
+    <string name="api_bridge_footer">Connected apps can use Anytype\'s local API while they are connected. Disconnecting an app removes its access.</string>
+    <string name="api_bridge_disconnect">Disconnect</string>
+    <string name="api_bridge_intro">AI assistants and other apps on this device that can use your Anytype data.</string>
+    <string name="api_bridge_disconnect_notice">Anytype couldn\'t delete this connection\'s key yet, so it may still work. Retry to delete it.</string>
+    <string name="api_bridge_retry">Retry</string>
+    <string name="api_bridge_last_used_today">Last used today</string>
+    <string name="api_bridge_last_used_yesterday">Last used yesterday</string>
+    <string name="api_bridge_last_used_on">Last used %1$s</string>
+    <string name="api_bridge_not_used_yet">Not used yet</string>
+    <plurals name="api_bridge_channel_count">
+        <item quantity="one">%d channel</item>
+        <item quantity="other">%d channels</item>
+    </plurals>
+    <plurals name="api_bridge_selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="api_bridge_all_channels_toggle">Allow access to all channels</string>
+    <string name="api_bridge_all_channels_hint">Includes channels you create or join later.</string>
+    <string name="api_bridge_search_channels">Search channels</string>
+    <string name="api_bridge_cooldown_toast">Try again in a moment</string>
+    <string name="api_bridge_change">Change</string>
+    <string name="api_bridge_change_access">Change access</string>
+    <string name="api_bridge_connected_on">Connected on %1$s</string>
+    <string name="api_bridge_disconnect_app">Disconnect %1$s</string>
+    <string name="api_bridge_disconnect_title">Disconnect %1$s?</string>
+    <string name="api_bridge_disconnect_body">It will lose access to your Anytype data until you connect it again.</string>
+    <string name="api_bridge_disconnected">%1$s is disconnected</string>
+    <string name="api_bridge_access_updated">Access updated</string>
+    <string name="api_bridge_access_updated_reconnect">Access updated. %1$s will reconnect with the new access.</string>
+    <string name="api_bridge_settings_row">Connected apps</string>
+    <!-- Joins the parts of a line, as in "Read and edit · 2 channels · Last used today". Keep the spaces. -->
+    <string name="api_bridge_separator">" · "</string>
+    <string name="api_bridge_no_channels_found">No channels found</string>
+
 </resources>

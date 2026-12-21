@@ -6,6 +6,7 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -47,6 +48,7 @@ import com.anytypeio.anytype.ui.profile.KeychainPhraseDialog
 import com.anytypeio.anytype.ui.qrcode.QrScannerActivity
 import com.anytypeio.anytype.ui_settings.account.AnyIdInfoSheet
 import com.anytypeio.anytype.ui_settings.account.NotificationSettingsScreen
+import com.anytypeio.anytype.apibridge.access.ConnectedAppsActivity
 import com.anytypeio.anytype.ui_settings.account.ProfileSettingsScreen
 import com.anytypeio.anytype.ui_settings.account.ProfileSettingsViewModel
 import javax.inject.Inject
@@ -164,7 +166,14 @@ class ProfileSettingsFragment : BaseBottomSheetComposeFragment() {
                                 findNavController().navigate(R.id.paymentsScreen)
                             }
                         },
-                        onShowQrCodeClicked = { vm.onShowQrCodeClicked() }
+                        onShowQrCodeClicked = { vm.onShowQrCodeClicked() },
+                        showConnectedApps = Build.VERSION.SDK_INT >= 35 &&
+                                resources.getBoolean(com.anytypeio.anytype.apibridge.R.bool.api_bridge_enabled),
+                        onConnectedAppsClicked = throttledClick(
+                            onClick = {
+                                startActivity(Intent(requireContext(), ConnectedAppsActivity::class.java))
+                            }
+                        )
                     )
                     if (showNotificationSettingsModal) {
                         NotificationSettingsScreen(
