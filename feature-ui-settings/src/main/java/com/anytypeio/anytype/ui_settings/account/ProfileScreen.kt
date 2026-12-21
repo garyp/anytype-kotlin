@@ -110,7 +110,9 @@ fun ProfileSettingsScreen(
     notificationsDisabled: Boolean,
     onOpenNotificationSettings: () -> Unit,
     onIdentityClicked: () -> Unit = onMembershipClicked,
-    onShowQrCodeClicked: () -> Unit = {}
+    onShowQrCodeClicked: () -> Unit = {},
+    showConnectedApps: Boolean = false,
+    onConnectedAppsClicked: () -> Unit = {}
 ) {
     LazyColumn(
         modifier = Modifier
@@ -166,6 +168,18 @@ fun ProfileSettingsScreen(
         }
         item {
             Divider(paddingStart = 16.dp, paddingEnd = 16.dp)
+        }
+        if (showConnectedApps) {
+            item {
+                Option(
+                    image = R.drawable.ic_settings_access,
+                    text = stringResource(R.string.api_bridge_settings_row),
+                    onClick = onConnectedAppsClicked
+                )
+            }
+            item {
+                Divider(paddingStart = 16.dp, paddingEnd = 16.dp)
+            }
         }
         if (showMembership?.isShowing == true) {
             item {
